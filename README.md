@@ -12,7 +12,7 @@ role:       Senior Full-Stack Developer
 based:      Paphos, Cyprus
 builds:     AI SaaS, cross-platform mobile apps, web shops, EV and healthcare platforms
 ships:      web, iOS and Android (App Store, Google Play)
-payments:   Stripe subscriptions and credits, in-app purchases on both stores
+payments:   Stripe subscriptions, in-app purchases on both stores
 security:   hardening, automated backups, incident and breach response
 compliance: privacy, terms, GDPR consent, retention, DPAs, licences, EU AI Act, DSA
 agents:     AI coding agents with custom skills, the right model and effort per task
