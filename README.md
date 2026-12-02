@@ -1,123 +1,54 @@
 ![Banner Image](https://github.com/npateras/npateras/blob/main/NPBanner4.png?raw=true)
 
-<h1 align="center"><b>Hi, I'm Nikolas Pateras </b><img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35"></h1>
+<h1 align="center">Hi, I'm Nikolas Pateras</h1>
+<p align="center"><b>Senior Full-Stack Developer</b> · Paphos, Cyprus</p>
 
 <p align="center">
-  <a href="https://github.com/DenverCoder1/readme-typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Time+New+Roman&color=1CB5E0&size=25&center=true&vCenter=true&width=600&height=100&lines=Mobile+App+Developer,;Studied+Computer+Science,;Active+Learner/Researcher,;Love+to+learn+new+things!+<3"></a>
+  <a href="https://www.linkedin.com/in/nikolas-pateras/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://stackoverflow.com/users/9004679/npateras"><img src="https://img.shields.io/badge/Stack%20Overflow-F58025?logo=stackoverflow&logoColor=white" alt="Stack Overflow"></a>
 </p>
 
-[![LinkedIn Link](https://img.shields.io/badge/LINKEDIN-12100E?logo=linkedin&color=282A36&logoColor=white)](https://www.linkedin.com/in/nikolas-pateras/)
-[![StackOverflow Link](https://img.shields.io/badge/STACKOVERFLOW-12100E?logo=stackoverflow&color=2bc6da&logoColor=white)](https://stackoverflow.com/users/9004679/npateras)
+I build complete products, from the first commit to the App Store: AI SaaS, cross-platform mobile apps with their own web shops, EV charging platforms and healthcare software for clinics. I design the architecture, write the code, ship to the App Store and Google Play, and work directly with clients.
 
-<br/>
-<br/>
+I also build in the parts most teams leave for later: GDPR, the EU AI Act, the DSA and consumer law, security (CSP, App Check, rate limiting) and products in up to 18 languages.
 
-Accomplished software developer, specializing in Android development using Kotlin. Skilled in creating innovative applications, designing intuitive UI/UX experiences, and optimizing code for improved task efficiency within the team. Prioritizing the production of high-quality code ensures enhanced performance, readability, and streamlined future updates to the program. Actively seeking a challenging opportunity in the mobile development sector.
+### 🛠️ Stack
 
+**Web**<br>
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat&logo=nextdotjs&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-0F172A?style=flat&logo=tailwindcss&logoColor=38BDF8)
+![shadcn/ui](https://img.shields.io/badge/shadcn%2Fui-000000?style=flat&logo=shadcnui&logoColor=white)
+
+**Mobile**<br>
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat&logo=flutter&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat&logo=dart&logoColor=white)
+![Riverpod](https://img.shields.io/badge/Riverpod-0553B1?style=flat)
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat&logo=kotlin&logoColor=white)
+
+**Backend & cloud**<br>
+![Firebase](https://img.shields.io/badge/Firebase-DD2C00?style=flat&logo=firebase&logoColor=white)
+![Cloud Functions](https://img.shields.io/badge/Cloud%20Functions-4285F4?style=flat&logo=googlecloud&logoColor=white)
+![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat&logo=cloudflare&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![Sentry](https://img.shields.io/badge/Sentry-362D59?style=flat&logo=sentry&logoColor=white)
+
+**Payments**<br>
+![Stripe](https://img.shields.io/badge/Stripe-635BFF?style=flat&logo=stripe&logoColor=white)
+![App Store](https://img.shields.io/badge/App%20Store%20IAP-0D96F6?style=flat&logo=appstore&logoColor=white)
+![Google Play](https://img.shields.io/badge/Google%20Play%20Billing-414141?style=flat&logo=googleplay&logoColor=white)
+
+**AI in production**<br>
+![Claude](https://img.shields.io/badge/Claude-D97757?style=flat&logo=anthropic&logoColor=white)
+![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=flat&logo=googlegemini&logoColor=white)
+![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat&logo=openai&logoColor=white)
+
+**Quality**<br>
+![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat&logo=playwright&logoColor=white)
+![Storybook](https://img.shields.io/badge/Storybook-FF4785?style=flat&logo=storybook&logoColor=white)
 
 ### 📈 GitHub Stats
-![Nikolas's GitHub Stats](https://github-readme-stats.vercel.app/api?username=npateras&theme=react&show_icons=true)
 
-<details>
-  <summary>More Stats</summary>
-  <br/>
-  
-  ![Nikolas's GitHub Stats](https://github-readme-stats.vercel.app/api?username=npateras&show_icons=true&count_private=true&theme=react&include_all_commits=true)
-         
-  ![Nikolas's Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=npateras&hide=html&layout=compact&theme=react)
-</details>
-
-
-### 💼 Skills
-<table width="320px">
-    <tbody>
-        <tr valign="top">
-          <td width="80px" align="center">
-            <span><strong>Kotlin</strong></span><br>
-            <img height="32px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kotlin/kotlin-original.svg"> 
-          </td>
-          <td width="80px" align="center">
-            <span><strong>Java</strong></span><br>
-            <img height="32" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg">
-            </td>
-          <td width="80px" align="center">
-            <span><strong>JavaScript</strong></span><br>
-            <img height="32px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-plain.svg"> 
-          </td>
-          <td width="80px" align="center">
-            <span><strong>C#</strong></span><br>
-            <img height="32px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg">
-            </td>
-          <td width="80px" align="center">
-            <span><strong>Python</strong></span><br>
-            <img height="32px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg">
-          </td>  
-          <td width="80px" align="center">
-            <span><strong>HTML</strong></span><br>
-            <img height="32" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg">
-          </td>
-          <td width="80px" align="center">
-            <span><strong>CSS</strong></span><br>
-            <img height="32px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg">
-          </td>
-        </tr>
-        <tr valign="top">
-          <td width="80px" align="center">
-            <span><strong>MySQL</strong></span><br>
-            <img height="32px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original-wordmark.svg">
-          </td>
-          <td width="80px" align="center">
-            <span><strong>MongoDB</strong></span><br>
-            <img height="32px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original-wordmark.svg">
-          </td>
-          <td width="80px" align="center">
-            <span><strong>Git</strong></span><br>
-            <img height="32px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-plain.svg">
-          </td>
-          <td width="80px" align="center">
-            <span><strong>GitHub</strong></span><br>
-            <img height="32px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg">
-          </td>
-          <td width="80px" align="center">
-            <span><strong>GitLab</strong></span><br>
-            <img height="32px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/gitlab/gitlab-original.svg">
-          </td>
-          <td width="80px" align="center">
-            <span><strong>AdobeXD</strong></span><br>
-            <img height="32px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/xd/xd-plain.svg">
-          </td>
-          <td width="80px" align="center">
-            <span><strong>Photoshop</strong></span><br>
-            <img height="32px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/photoshop/photoshop-plain.svg">
-          </td>
-        </tr>
-    </tbody>
-</table>
-
-<details>
-  <summary>More Skills</summary>
-  <br/>
-  
-  ![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=flat&logo=typescript&logoColor=white)
-  ![ASP.NET](https://img.shields.io/badge/ASP.NET-007ACC?style=flat&logo=dotnet&logoColor=white)
-  ![C++](https://img.shields.io/badge/C++-007ACC?style=flat&logo=cplusplus&logoColor=white)
-  ![SQL Server](https://img.shields.io/badge/SQL%20Server-007ACC?style=flat&logo=microsoftsqlserver&logoColor=white)
-  ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-007ACC?style=flat&logo=postgresql&logoColor=white)
-  ![Firebase](https://img.shields.io/badge/Firebase-007ACC?style=flat&logo=firebase&logoColor=white)
-  ![Bootstrap](https://img.shields.io/badge/Bootstrap-007ACC?style=flat&logo=bootstrap&logoColor=white)
-  ![Node.js](https://img.shields.io/badge/Node.js-007ACC?style=flat&logo=nodedotjs&logoColor=white)
-  ![UML](https://img.shields.io/badge/UML-007ACC?style=flat&logo=uml&logoColor=white)
-  
-</details>
-
-<br/>
-
-## 📣 How about an amazing joke before you go?
-
-![Jokes Card](https://readme-jokes.vercel.app/api?hideBorder&theme=react)
-
-_Generated with [Jokes API](https://readme-jokes.vercel.app/api)_
-
----
-
-<br>
+![Nikolas's GitHub Stats](https://github-readme-stats.vercel.app/api?username=npateras&theme=react&show_icons=true&count_private=true&include_all_commits=true)
