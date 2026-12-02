@@ -5,7 +5,7 @@
   <a href="https://stackoverflow.com/users/9004679/npateras"><img src="https://img.shields.io/badge/Stack%20Overflow-0b0f14?style=flat-square&logo=stackoverflow&logoColor=2dd4bf" alt="Stack Overflow"></a>
 </p>
 
-I build complete products, from the first commit to the App Store. Lead developer on web and mobile products end to end: architecture, code, store releases and client communication.
+I build complete products, from the first commit to the App Store, and make sure they are secure and legally ready to launch. Lead developer on web and mobile products end to end: architecture, code, store releases and client communication.
 
 ```yaml
 role:       Senior Full-Stack Developer
@@ -13,8 +13,11 @@ based:      Paphos, Cyprus
 builds:     AI SaaS, cross-platform mobile apps, web shops, EV and healthcare platforms
 ships:      web, iOS and Android (App Store, Google Play)
 payments:   Stripe subscriptions and credits, in-app purchases on both stores
+security:   hardening, automated backups, incident and breach response
+compliance: privacy, terms, GDPR consent, retention, DPAs, licences, EU AI Act, DSA
 ai:         Claude, Gemini and OpenAI models in production
-compliance: GDPR, EU AI Act, DSA and consumer law, built into the product
+agents:     AI coding agents with custom skills, the right model and effort per task
+automation: CI checks, scheduled backups and data clean-up run on their own
 languages:  products in up to 18 languages, including RTL
 ```
 
@@ -27,3 +30,10 @@ languages:  products in up to 18 languages, including RTL
 </p>
 
 Also: Stripe, shadcn/ui, Riverpod, Playwright, Storybook.
+
+### Open source
+
+- [flutter/packages](https://github.com/flutter/packages/pull/13455): go_router_builder, allow `build` 5
+- [firebase/flutterfire](https://github.com/firebase/flutterfire/pull/18877): auth example test fix
+- [danger/danger-js](https://github.com/danger/danger-js/pull/1550): load the Babel config so Babel 8 works
+- [lochie/skullet](https://github.com/lochie/skullet/pull/14): keep a lone React child a single element so Radix Slot works
