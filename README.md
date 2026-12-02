@@ -17,7 +17,7 @@ security:   hardening, automated backups, incident and breach response
 compliance: privacy, terms, GDPR consent, retention, DPAs, licences, EU AI Act, DSA
 agents:     AI coding agents with custom skills, the right model and effort per task
 automation: CI checks, scheduled backups and data clean-up run on their own
-localization: multi-language products, including RTL
+i18n:       multi-language products, including RTL
 ```
 
 ### Stack
