@@ -27,10 +27,3 @@ languages:  products in up to 18 languages, including RTL
 </p>
 
 Also: Stripe, shadcn/ui, Riverpod, Playwright, Storybook.
-
-### Activity
-
-<p>
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=npateras&show_icons=true&count_private=true&include_all_commits=true&hide_border=true&bg_color=0b0f14&title_color=2dd4bf&icon_color=2dd4bf&text_color=c9d1d9" alt="GitHub stats">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=npateras&layout=compact&hide=html,css&hide_border=true&bg_color=0b0f14&title_color=2dd4bf&text_color=c9d1d9" alt="Top languages">
-</p>
