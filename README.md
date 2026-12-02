@@ -1,4 +1,4 @@
-![Banner Image](https://github.com/npateras/npateras/blob/main/NPBanner4.png?raw=true)
+![Banner Image](https://github.com/npateras/npateras/blob/main/Banner2026.png?raw=true)
 
 <h1 align="center">Hi, I'm Nikolas Pateras</h1>
 <p align="center"><b>Senior Full-Stack Developer</b> · Paphos, Cyprus</p>
