@@ -15,4 +15,4 @@
   <a href="https://stackoverflow.com/users/9004679/npateras"><img src="assets/stackoverflow.svg" width="48%" alt="Stack Overflow: npateras"></a>
 </p>
 
-<p align="center"><sub>Senior Full-Stack Developer · Paphos, Cyprus · TypeScript · Next.js · React · Node.js · Flutter · Dart · Firebase · Cloudflare · Stripe · iOS and Android · Security · GDPR · EU AI Act · DSA · AI agents</sub></p>
+<p align="center"><sub>Senior Full-Stack Developer · Paphos, Cyprus · TypeScript · Next.js · React · Flutter · Firebase · Stripe · Security · GDPR · EU AI Act · AI agents</sub></p>
