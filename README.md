@@ -28,9 +28,9 @@
 - **AI agents:** coding agents with custom skills and model routing
 - **i18n:** multi-language products, including RTL
 
-**Web:** TypeScript, Next.js, React, Node.js, Tailwind CSS, shadcn/ui
-**Mobile:** Flutter, Dart, Riverpod, Kotlin, iOS, Android
-**Cloud:** Firebase, Cloud Functions, Cloudflare, Google Cloud, Stripe
-**Quality:** Playwright, Storybook, Sentry, GitHub Actions, Python
+- **Web:** TypeScript, Next.js, React, Node.js, Tailwind CSS, shadcn/ui
+- **Mobile:** Flutter, Dart, Riverpod, Kotlin, iOS, Android
+- **Cloud:** Firebase, Cloud Functions, Cloudflare, Google Cloud, Stripe
+- **Quality:** Playwright, Storybook, Sentry, GitHub Actions, Python
 
 </details>
