@@ -97,7 +97,7 @@ def stack():
     body = f"""
   <text x="28" y="80" font-family="{MONO}" font-size="13" fill="{MUTED}"><tspan fill="{TEAL}">$</tspan> ls ~/stack</text>
 """ + "\n".join(out)
-    return frame(y + 10, body, "stack", 2)
+    return frame(y + 10, body, "stack", 1)
 
 
 def card(label, handle, glyph):
@@ -115,7 +115,7 @@ def card(label, handle, glyph):
 
 if __name__ == "__main__":
     (OUT / "hero.svg").write_text(hero(), encoding="utf8")
-    (OUT / "about.svg").write_text(about(), encoding="utf8")
+
     (OUT / "stack.svg").write_text(stack(), encoding="utf8")
     (OUT / "linkedin.svg").write_text(card("LinkedIn", "in/nikolas-pateras", "in"), encoding="utf8")
     (OUT / "stackoverflow.svg").write_text(card("Stack Overflow", "users/9004679/npateras", "SO"), encoding="utf8")
