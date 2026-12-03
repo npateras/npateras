@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="408" height="84" viewBox="0 0 408 84">
+  <rect x=".5" y=".5" width="407" height="83" rx="10" fill="#0d1218" stroke="#1f2a33"/>
+  <rect x="20" y="20" width="44" height="44" rx="8" fill="#0b0f14" stroke="#2dd4bf" stroke-opacity=".6"/>
+  <text x="42" y="48" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'Cascadia Code',Menlo,Consolas,monospace" font-size="16" font-weight="700" fill="#2dd4bf">SO</text>
+  <text x="82" y="38" font-family="ui-monospace,SFMono-Regular,'Cascadia Code',Menlo,Consolas,monospace" font-size="16" font-weight="700" fill="#e6edf3">Stack Overflow</text>
+  <text x="82" y="60" font-family="ui-monospace,SFMono-Regular,'Cascadia Code',Menlo,Consolas,monospace" font-size="13" fill="#8b949e">users/9004679/npateras</text>
+  <text x="386" y="48" text-anchor="end" font-family="ui-monospace,SFMono-Regular,'Cascadia Code',Menlo,Consolas,monospace" font-size="16" fill="#4b5563">↗</text>
+</svg>

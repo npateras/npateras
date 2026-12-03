@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="367" viewBox="0 0 840 367">
+  <defs>
+    <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#ffffff" opacity=".045"/></pattern>
+    <radialGradient id="glow" cx="85%" cy="0%" r="60%"><stop offset="0" stop-color="#2dd4bf" stop-opacity=".10"/><stop offset="1" stop-color="#2dd4bf" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect x=".5" y=".5" width="839" height="366" rx="10" fill="#0d1218" stroke="#1f2a33"/>
+  <rect x=".5" y=".5" width="839" height="366" rx="10" fill="url(#dots)"/>
+  <rect x=".5" y=".5" width="839" height="366" rx="10" fill="url(#glow)"/>
+  <text x="28" y="40" font-family="ui-monospace,SFMono-Regular,'Cascadia Code',Menlo,Consolas,monospace" font-size="17" font-weight="700" fill="#e6edf3"><tspan fill="#2dd4bf">~/</tspan>about</text>
+  <text x="812" y="40" text-anchor="end" font-family="ui-monospace,SFMono-Regular,'Cascadia Code',Menlo,Consolas,monospace" font-size="12" fill="#4b5563">// 01</text>
+  <rect x="28" y="52" width="784" height="1" fill="#1f2a33"/>
+  <rect x="28" y="51" width="64" height="2" fill="#2dd4bf"/>
+
+  <text x="28" y="80" font-family="ui-monospace,SFMono-Regular,'Cascadia Code',Menlo,Consolas,monospace" font-size="13" fill="#8b949e"><tspan fill="#2dd4bf">$</tspan> cat about.yaml</text>
+  <text x="44" y="108" font-family="ui-monospace,SFMono-Regular,'Cascadia Code',Menlo,Consolas,monospace" font-size="14" fill="#4b5563">role ›</text><text x="172" y="108" font-family="ui-monospace,SFMono-Regular,'Cascadia Code',Menlo,Consolas,monospace" font-size="14" fill="#e6edf3">Senior Full-Stack Developer</text>
+  <text x="44" y="135" font-family="ui-monospace,SFMono-Regular,'Cascadia Code',Menlo,Consolas,monospace" font-size="14" fill="#4b5563">base ›</text><text x="172" y="135" font-family="ui-monospace,SFMono-Regular,'Cascadia Code',Menlo,Consolas,monospace" font-size="14" fill="#e6edf3">Paphos, Cyprus</text>
+  <text x="44" y="162" font-family="ui-monospace,SFMono-Regular,'Cascadia Code',Menlo,Consolas,monospace" font-size="14" fill="#4b5563">ships ›</text><text x="172" y="162" font-family="ui-monospace,SFMono-Regular,'Cascadia Code',Menlo,Consolas,monospace" font-size="14" fill="#e6edf3">web, iOS and Android (App Store, Google Play)</text>
+  <text x="44" y="189" font-family="ui-monospace,SFMono-Regular,'Cascadia Code',Menlo,Consolas,monospace" font-size="14" fill="#4b5563">stack ›</text><text x="172" y="189" font-family="ui-monospace,SFMono-Regular,'Cascadia Code',Menlo,Consolas,monospace" font-size="14" fill="#e6edf3">TypeScript · Next.js · React · Flutter · Firebase</text>
+  <text x="44" y="216" font-family="ui-monospace,SFMono-Regular,'Cascadia Code',Menlo,Consolas,monospace" font-size="14" fill="#4b5563">payments ›</text><text x="172" y="216" font-family="ui-monospace,SFMono-Regular,'Cascadia Code',Menlo,Consolas,monospace" font-size="14" fill="#e6edf3">Stripe subscriptions, in-app purchases on both stores</text>
+  <text x="44" y="243" font-family="ui-monospace,SFMono-Regular,'Cascadia Code',Menlo,Consolas,monospace" font-size="14" fill="#4b5563">security ›</text><text x="172" y="243" font-family="ui-monospace,SFMono-Regular,'Cascadia Code',Menlo,Consolas,monospace" font-size="14" fill="#e6edf3">hardening, automated backups, incident response</text>
+  <text x="44" y="270" font-family="ui-monospace,SFMono-Regular,'Cascadia Code',Menlo,Consolas,monospace" font-size="14" fill="#4b5563">compliance ›</text><text x="172" y="270" font-family="ui-monospace,SFMono-Regular,'Cascadia Code',Menlo,Consolas,monospace" font-size="14" fill="#e6edf3">GDPR, consent, retention, licences, EU AI Act, DSA</text>
+  <text x="44" y="297" font-family="ui-monospace,SFMono-Regular,'Cascadia Code',Menlo,Consolas,monospace" font-size="14" fill="#4b5563">agents ›</text><text x="172" y="297" font-family="ui-monospace,SFMono-Regular,'Cascadia Code',Menlo,Consolas,monospace" font-size="14" fill="#e6edf3">coding agents with custom skills and model routing</text>
+  <text x="44" y="324" font-family="ui-monospace,SFMono-Regular,'Cascadia Code',Menlo,Consolas,monospace" font-size="14" fill="#4b5563">i18n ›</text><text x="172" y="324" font-family="ui-monospace,SFMono-Regular,'Cascadia Code',Menlo,Consolas,monospace" font-size="14" fill="#e6edf3">multi-language products, including RTL</text>
+</svg>
