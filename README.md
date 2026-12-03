@@ -2,19 +2,9 @@
   <img src="assets/hero.svg" width="100%" alt="Nikolas Pateras. Senior full-stack developer in Paphos, Cyprus. Web, iOS and Android, from the first commit to the App Store. Secure by default and ready for an EU launch.">
 </p>
 
-```text
-$ cat about.yaml
-
-role:        Senior Full-Stack Developer
-based:       Paphos, Cyprus
-ships:       web, iOS and Android (App Store, Google Play)
-stack:       TypeScript · Next.js · React · Flutter · Firebase
-payments:    Stripe subscriptions, in-app purchases on both stores
-security:    hardening, automated backups, incident response
-compliance:  GDPR, consent, retention, licences, EU AI Act, DSA
-agents:      coding agents with custom skills and model routing
-i18n:        multi-language products, including RTL
-```
+<p align="center">
+  <img src="assets/about.svg" width="100%" alt="About: Senior Full-Stack Developer based in Paphos, Cyprus. Ships web, iOS and Android. Stack: TypeScript, Next.js, React, Flutter, Firebase. Stripe and in-app purchases, security hardening and backups, GDPR and EU compliance, AI coding agents, multi-language products including RTL.">
+</p>
 
 <p align="center">
   <img src="assets/stack.svg" width="100%" alt="Stack: TypeScript, Next.js, React, Node.js, Tailwind CSS, shadcn/ui, Flutter, Dart, Riverpod, Kotlin, iOS, Android, Firebase, Cloud Functions, Cloudflare, Google Cloud, Stripe, Playwright, Storybook, Sentry, GitHub Actions, Python.">
